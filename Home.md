@@ -15,7 +15,6 @@ This can be done simply by calling TUI directly: **tui**
 
 
 ## Provides - Commands
-Commands that wont be renamed:
 * tui
 * tui-echo
 * tui-edit
