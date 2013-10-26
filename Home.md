@@ -17,7 +17,7 @@ This can be done simply by calling TUI directly: **tui**
 ## Provides - Commands
 * tui
 * tui-echo
-* tui-edit
+* [tui-edit](https://github.com/sri-arjuna/tui/wiki/tui-edit)
 * tui-download
 * tui-header
 * tui-indi
