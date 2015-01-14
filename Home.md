@@ -50,7 +50,7 @@ tui-status requires a number/exit status as first argument, that number is trans
 * tui-printf
 * tui-newscript
 * tui-read
-* tui-status
+* [tui-status](https://github.com/sri-arjuna/tui/wiki/tui-status)
 * tui-tar
 * tui-title
 
