@@ -7,8 +7,28 @@ You have those scripts, structured by folders, but fail to get an usefull menu f
 
 Here are the tools, for you to make your new masterpieces of scripts!
 
-In most of the screenshots, you see the **theme** ***default-blue***
+In most of the screenshots, you see the ***theme: default-blue***, though there are others.
+Simply change it by typing:
 
+    tui theme <tab>
+
+
+They are best used in full screen terminals, but also work well in terminal windows, as long the minimum width is somewhat around 80-100 columns.
+
+You can use it to verify your REGEX before using **mv**, for example:
+
+	for f in *
+	do	tui-echo "$f"	"${f/$STR_REMOVE/$STR_REPLACE}
+	done
+But one of the most used simplifiers is:
+
+	if tui-yesno "Is it true?"
+	then	tui-status $? "Success"
+	else	tui-status $? "Failure"
+	fi
+
+tui-yesno will simply print the question, and expecting (& accepting) ysjo as yes/true, everything else is no/false.
+tui-status requires a number/exit status as first argument, that number is translated into a visual string and reported init-style'ish.
 
 ## Provides - Commands
 * tui
@@ -25,7 +45,3 @@ In most of the screenshots, you see the **theme** ***default-blue***
 * tui-tar
 * tui-title
 
-Commands that might be renamed:
-* tui-bol-dir
-* tui-bol-yesno
-* tui-str-usb
