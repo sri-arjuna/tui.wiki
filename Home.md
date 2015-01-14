@@ -27,6 +27,15 @@ But one of the most used simplifiers is:
 	else	tui-status $? "Failure"
 	fi
 
+And this is actualy almost the same:
+
+	tui-yesno "Is it true?"
+	
+	if tui-status $? "Success"
+	then	tui-echo "Do this on success"
+	else	tui-echo "Do that on failure"
+	fi
+
 tui-yesno will simply print the question, and expecting (& accepting) ysjo as yes/true, everything else is no/false.
 tui-status requires a number/exit status as first argument, that number is translated into a visual string and reported init-style'ish.
 
