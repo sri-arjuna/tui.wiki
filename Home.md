@@ -1,17 +1,13 @@
-## TUI - Text User Interface for scripts
+## TUI - A line based Text User Interface framework for scripts
 
-Runs in these shells: bash, csh, ksh, sh and zsh.
-The inferface is based upon /bin/sh.
+When writing scripts, arent you tired to write basic checks all the time over and over again?
+You know, that basic stuff like, "Do you want to do this? (y/n)" ?
+Or simply execute a command and have a cool init-style status message for it?
+You have those scripts, structured by folders, but fail to get an usefull menu for this?
 
-TUI does not try to emulate a Windowed environment, as it does not support mouse actions.
-For it doesnt try to simulate windows, as it is focused on displaying text, giving you some options to display your output.
+Here are the tools, for you to make your new masterpieces of scripts!
 
-For one it may be configured per-user, giving the user the change to change the appearance of TUI.
-Further users and/or sysadmins can change the defaults for {BROWSER,EDITOR}_{CLI,GUI}.
-This gives any writer of the scripts to chance to just call: tui-edit [/path/to/]FILENAME, without the need to worry if or which editor is installed or whether the user is in GUI or TTY.
-
-This said, you have figured it is highly recomended to 'configure' or 'setup' TUI before actualy using.
-This can be done simply by calling TUI directly: **tui**
+In most of the screenshots, you see the **theme** ***default-blue***
 
 
 ## Provides - Commands
