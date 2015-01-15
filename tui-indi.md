@@ -2,7 +2,6 @@
 
 Description:
 ------------
-
 This is an endless loop of: "\ - / |".
 
 Examples:
