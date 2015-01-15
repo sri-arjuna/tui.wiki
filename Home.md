@@ -82,7 +82,6 @@ These tools should simplify some often repeated tasks
 * [tui-indi](https://github.com/sri-arjuna/tui/wiki/tui-indi)
 * [tui-log](https://github.com/sri-arjuna/tui/wiki/tui-log)
 * [tui-rnd](https://github.com/sri-arjuna/tui/wiki/tui-rnd)
-* [tui-str-usb](https://github.com/sri-arjuna/tui/wiki/tui-str-usb)
 
 
 User interactions : Script
