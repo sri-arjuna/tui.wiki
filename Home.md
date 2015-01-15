@@ -41,16 +41,16 @@ tui-status requires a number/exit status as first argument, that number is trans
 
 ## Provides - Commands
 * tui
-* tui-echo
+* [tui-echo](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * [tui-edit](https://github.com/sri-arjuna/tui/wiki/tui-edit)
 * tui-download
-* tui-header
+* [tui-header](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * tui-indi
 * tui-press
-* tui-printf
+* [tui-printf](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * tui-newscript
 * tui-read
 * [tui-status](https://github.com/sri-arjuna/tui/wiki/tui-status)
 * tui-tar
-* tui-title
+* [tui-title](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 
