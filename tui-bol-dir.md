@@ -3,7 +3,7 @@
 Description:
 ------------
 
-A simply coding assistant, to help make sure a folder exists.
+This coding helper assists you to make sure a folder exists.
 
 It reports wether the folder was found, created, or could not be created.
 
