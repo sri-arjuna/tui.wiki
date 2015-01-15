@@ -21,7 +21,7 @@ Will look like this, after i entered 'brown':
 	# | A Question about haircolor: brown                                    | #
 
 At all times you can fallback to the real read, and make it look almost the same:
-Note, sourcing tui is required so you get the variable **$BORDER_LEFT**
+Note, sourcing tui is required so you get the variable *$BORDER_LEFT*
 
 	source tui
 	msg="A question about age:"
