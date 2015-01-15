@@ -53,12 +53,17 @@ But here is more, if you are going to 'start' something, which takes a while, yo
 
     tui-status 2 "Starting something"
 
-This will output as:
-
-    # | Starting something                                          [  ∞   ] | #
 
 If you had sourced tui previously in your script, you could use the $RET_XY values instead.
 See a list of options with:
 
     tui-status -h
+
+If you have started something, but do not want to have that longer visible than required, pass **-r**, so the cursors returns to the line, and your next output will overwrite this message.
+Combined, this could look like:
+
+    tui-status -r $RET_WORK "Message"
     
+This will output as:
+
+    # | Starting something                                          [  ∞   ] | #
