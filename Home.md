@@ -2,14 +2,12 @@
 
 1. Intro
 2. [Commands, Methodology](https://github.com/sri-arjuna/tui/wiki#commands---methodology)
-
-2.1. [Out of Scale](https://github.com/sri-arjuna/tui/wiki#out-of-scale)
-2.2. [Basic Display](https://github.com/sri-arjuna/tui/wiki#basic-display)
-2.2. [Coding Helpers](https://github.com/sri-arjuna/tui/wiki#coding-helpers)
-2.3. [User interactions : Script](https://github.com/sri-arjuna/tui/wiki#user-interactions-:-script)
-2.4. [User interactions : External commands](https://github.com/sri-arjuna/tui/wiki#user-interactions-:-external-commands)
-2.5. [Advanced](https://github.com/sri-arjuna/tui/wiki#advanced)
-
+	2.1. [Out of Scale](https://github.com/sri-arjuna/tui/wiki#out-of-scale)
+	2.2. [Basic Display](https://github.com/sri-arjuna/tui/wiki#basic-display)
+	2.2. [Coding Helpers](https://github.com/sri-arjuna/tui/wiki#coding-helpers)
+	2.3. [User interactions : Script](https://github.com/sri-arjuna/tui/wiki#user-interactions-:-script)
+	2.4. [User interactions : External commands](https://github.com/sri-arjuna/tui/wiki#user-interactions-:-external-commands)
+	2.5. [Advanced](https://github.com/sri-arjuna/tui/wiki#advanced)
 3. [Commands, Alphabetic](https://github.com/sri-arjuna/tui/wiki#commands---alphabetic-order)
 
 When writing scripts, arent you tired to write basic checks all the time over and over again?
