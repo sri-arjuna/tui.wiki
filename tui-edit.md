@@ -22,6 +22,7 @@ Usage:
 
 Configuration:
 --------------
+
 * /etc/tui/apps.conf
 
 * $HOME/.config/tui/apps.conf
