@@ -26,12 +26,13 @@ Could present itself like:
 But to preserve a select-like menu, how about this:
 
 	string=""
+	list="a b"
 	while [[ ! "$string" = "quit" ]]
 	do
  	 	string=$(tui-select quit $list)
  	 	
 		case "$string" in
-		condition)	echo one	;;
-		condition)	echo two	;;
+		a)	echo one	;;
+		b)	echo two	;;
 		esac
 	done
