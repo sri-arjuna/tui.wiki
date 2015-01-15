@@ -25,11 +25,8 @@ Examples:
 ---------
     tui-echo
     tui-echo one
-    tui-echo one \
-             two
-    tui-echo one \
-             two \
-	     three
+    tui-echo one two
+    tui-echo one two three
 	     
 This will output like this (also for tui-header), and theoreticly for tui-printf - though it would overwrite itself each time):
 
@@ -38,7 +35,7 @@ This will output like this (also for tui-header), and theoreticly for tui-printf
     # | one                                                              two | #
     # | one                             two                            three | #
 
-As already mentioned, for tui-title it would look a little diffrent.
+As already mentioned, for tui-title it would look a little diffrent, but just for the line with one string.
 
     # |                                                                      | #
     # |                                 one                                  | #
