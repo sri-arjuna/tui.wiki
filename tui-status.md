@@ -17,20 +17,48 @@ A very simple demonstration:
     [[ -f filename ]]
     tui-status $? "File exists"
 
+This could output like this:
+
+    # | File exists                                                 [  ✔   ] | #
+
+
 This will print an init-style message, with "File exists" on the left side, and either a DONE or a FAIL.
 tui-status has another neat trick, it passes the numeric value as exit status.
 That way, you can simply catch it, or, use it with an if-then-codeblock.
 
     [[ -f filename ]]
-
     if tui-status $? "File exists"
-    then    cp filename target
+    then    tui-echo do_something
+    else    tui-echo something-else
     fi
 
+This could output like this:
 
-	tui-yesno "Is it true?"
-	
-	if tui-status $? "Success"
-	then	tui-echo "Do this on success"
-	else	tui-echo "Do that on failure"
-	fi
+    # | File exists                                                 [  ✘   ] | #
+    # | something-else                                                       | #
+
+Obviously you could customize the message, by a diffrent approach:
+
+    if [[ -f filename ]]
+    then    tui-status $? "File exists"
+    else    tui-status $? "File does not exists"
+    fi
+
+This could look like either one line:
+
+    # | File does not exists                                        [  ✘   ] | #
+    # | File exists                                                 [  √   ] | #
+
+But here is more, if you are going to 'start' something, which takes a while, you can inform the user about it.
+
+    tui-status 2 "Starting something"
+
+This will output as:
+
+    # | Starting something                                          [  ∞   ] | #
+
+If you had sourced tui previously in your script, you could use the $RET_XY values instead.
+See a list of options with:
+
+    tui-status -h
+    
