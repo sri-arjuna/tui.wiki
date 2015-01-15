@@ -39,20 +39,48 @@ And this is actualy almost the same:
 tui-yesno will simply print the question, and expecting (& accepting) ysjo as yes/true, everything else is no/false.
 tui-status requires a number/exit status as first argument, that number is translated into a visual string and reported init-style'ish.
 
-## Provides - Commands
+## Commands - Alphabetic order
 * [tui](https://github.com/sri-arjuna/tui/wiki/TUI)
+* [tui-bol-dir]()
 * [tui-bgjob](https://github.com/sri-arjuna/tui/wiki/tui-bgjob)
 * [tui-bol-sudo](https://github.com/sri-arjuna/tui/wiki/tui-bol-sudo)
+* [tui-browser]()
+* [tui-conf-editor]()
+* [tui-conf-get]()
+* [tui-conf-set]()
+* [tui-dd]()
+* [tui-download]()
 * [tui-echo](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * [tui-edit](https://github.com/sri-arjuna/tui/wiki/tui-edit)
-* tui-download
+* [tui-filemgr]()
 * [tui-header](https://github.com/sri-arjuna/tui/wiki/tui-printf)
-* tui-indi
-* tui-press
+* [tui-indi]()
+* [tui-install]()
+* [tui-list]()
+* [tui-log]()
+* [tui-new-browser]()
+* [tui-new-manpage]()
+* [tui-new-script]()
+* [tui-press]()
 * [tui-printf](https://github.com/sri-arjuna/tui/wiki/tui-printf)
-* tui-newscript
-* tui-read
+* [tui-progress]()
+* [tui-psm]()
+* [tui-read]()
+* [tui-rnd]()
+* [tui-select]()
 * [tui-status](https://github.com/sri-arjuna/tui/wiki/tui-status)
-* tui-tar
+* [tui-str-usb]()
+* [tui-tar]()
+* [tui-terminal]()
 * [tui-title](https://github.com/sri-arjuna/tui/wiki/tui-printf)
+* [tui-title]()
+* [tui-wait]()
+* [tui-web]()
+* [tui-yesno]()
 
+## Commands - Methodology
+-------------------
+
+Out of scale
+--
+* tui-browser, 
