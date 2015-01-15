@@ -14,11 +14,13 @@ Basicly, it is tui-printf with the third string beeing diffrent kind of progress
 Examples:
 ---------
 The simplest use is with the default progress indication, the animated dash.
+
 	for entry in $list
 	do 	tui-progress "Working with:" 	"$entry"
 	done
 
-A little bit more preparation is needed, when you want the list processed to have the current and max number displayed
+A little bit more preparation is needed, when you want the list processed to have the current and max number displayed.
+
 	declare -a list
 	list=$(ls)
 	count=${#list[@]}
@@ -34,7 +36,7 @@ A little bit more preparation is needed, when you want the list processed to hav
 
 Simliar is for the the bar progress indication, but it has one drawback.
 Like the 'max' number indication, it requires a maximum value, and upon each new call, the bar fills up more relativly to its percentage, which is displayed either.
-Furthermore, 
+
 	declare -a list
 	list=$(ls)
 	count=${#list[@]}
