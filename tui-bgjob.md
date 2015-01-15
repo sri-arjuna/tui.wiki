@@ -10,6 +10,7 @@ It even returns wether or not the background job was exited successfull or if it
 And if your script which runs in the background changes the size of a file, you can display that file its size, by passing the **-f FILE** option.
 
 Either way, it expects 3 arguments:
+
 0. (Optional:  -f file , which file its size shall be displayed)
 1. The file to execute
 2. The message that is displayed while running
