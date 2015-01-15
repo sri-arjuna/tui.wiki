@@ -21,6 +21,8 @@ if starts splitting them up. Each split up, will be right oriented, so a line st
 Sadly, it just can happen to produce infinite loops if you try to print too many information on a single line when the terminal window is not wide enough.
 Using monospace fonts, a width of around 100 columns or wider is recommended, for my scripts, this preserves infitie loops in 99.9% of all cases, IF they occour.
 
+Examples:
+---------
     tui-echo
     tui-echo one
     tui-echo one \
