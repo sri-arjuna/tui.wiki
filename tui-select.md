@@ -18,16 +18,16 @@ Examples:
 	
 Could present itself like:
 
-	# | 1) data                        2) base                       3) libs | #
-	# | 4) logs                                                      5) vars | #
+	# | 1) base                   2) data                  3) dir with space | #
+	# | 4) libs                        5) logs                       6) vars | #
 	# | > 
+
 
 
 But to preserve a select-like menu, how about this:
 
 	string=""
 	list="a b"
-     
 	while true ; do
  	 	string=$(tui-select quit $list)
  	 	
