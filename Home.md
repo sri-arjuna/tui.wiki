@@ -1,5 +1,9 @@
 ## TUI - A line based Text User Interface framework for scripts
 
+1. Intro
+2. [Commands, Methodology](https://github.com/sri-arjuna/tui/wiki#commands---methodology)
+3. [Commands, Alphabetic](https://github.com/sri-arjuna/tui/wiki#commands---alphabetic-order)
+
 When writing scripts, arent you tired to write basic checks all the time over and over again?
 You know, that basic stuff like, "Do you want to do this? (y/n)" ?
 Or simply execute a command and have a cool init-style status message for it?
@@ -10,7 +14,7 @@ Here are the tools, for you to make your new masterpieces of scripts!
 In most of the screenshots, you see the ***theme: default-blue***, though there are others.
 Simply change it by typing:
 
-    tui theme <tab>
+	tui theme <tab>
 
 
 They are best used in full screen terminals, but also work well in terminal windows, as long the minimum width is somewhat around 80-100 columns.
@@ -40,9 +44,6 @@ tui-yesno will simply print the question, and expecting (& accepting) ysjo as ye
 tui-status requires a number/exit status as first argument, that number is translated into a visual string and reported init-style'ish.
 
 But see more on the according wiki page:
-
-1. [Commands, Methodology](https://github.com/sri-arjuna/tui/wiki#commands---methodology)
-2. [Commands, Alphabetic](https://github.com/sri-arjuna/tui/wiki#commands---alphabetic-order)
 
 
 Commands - Methodology
