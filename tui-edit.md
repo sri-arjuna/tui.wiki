@@ -16,7 +16,8 @@ If you ever should experience that no editor is opened, please raise an issue an
 
 Usage:
 ------
-tui-edit [/path/to/]FILENAME FILE2 ...
+
+    tui-edit [/path/to/]FILE1 FILE2 ...
 
 
 Configuration:
