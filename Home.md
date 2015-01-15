@@ -41,46 +41,86 @@ tui-status requires a number/exit status as first argument, that number is trans
 
 ## Commands - Alphabetic order
 * [tui](https://github.com/sri-arjuna/tui/wiki/TUI)
-* [tui-bol-dir]()
+* [tui-bol-dir](https://github.com/sri-arjuna/tui/wiki/tui-bol-dir)
 * [tui-bgjob](https://github.com/sri-arjuna/tui/wiki/tui-bgjob)
 * [tui-bol-sudo](https://github.com/sri-arjuna/tui/wiki/tui-bol-sudo)
-* [tui-browser]()
-* [tui-conf-editor]()
-* [tui-conf-get]()
-* [tui-conf-set]()
-* [tui-dd]()
-* [tui-download]()
+* [tui-browser](https://github.com/sri-arjuna/tui/wiki/tui-browser)
+* [tui-conf-editor](https://github.com/sri-arjuna/tui/wiki/tui-conf-editor)
+* [tui-conf-get](https://github.com/sri-arjuna/tui/wiki/tui-conf-get)
+* [tui-conf-set](https://github.com/sri-arjuna/tui/wiki/tui-conf-set)
+* [tui-dd](https://github.com/sri-arjuna/tui/wiki/tui-dd)
+* [tui-download](https://github.com/sri-arjuna/tui/wiki/tui-download)
 * [tui-echo](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * [tui-edit](https://github.com/sri-arjuna/tui/wiki/tui-edit)
-* [tui-filemgr]()
+* [tui-filemgr](https://github.com/sri-arjuna/tui/wiki/tui-filemgr)
 * [tui-header](https://github.com/sri-arjuna/tui/wiki/tui-printf)
-* [tui-indi]()
-* [tui-install]()
-* [tui-list]()
-* [tui-log]()
-* [tui-new-browser]()
-* [tui-new-manpage]()
-* [tui-new-script]()
-* [tui-press]()
+* [tui-indi](https://github.com/sri-arjuna/tui/wiki/tui-indi)
+* [tui-install](https://github.com/sri-arjuna/tui/wiki/tui-install)
+* [tui-list](https://github.com/sri-arjuna/tui/wiki/tui-list)
+* [tui-log](https://github.com/sri-arjuna/tui/wiki/tui-log)
+* [tui-new-browser](https://github.com/sri-arjuna/tui/wiki/tui-new-browser)
+* [tui-new-manpage](https://github.com/sri-arjuna/tui/wiki/tui-new-manpage)
+* [tui-new-script](https://github.com/sri-arjuna/tui/wiki/tui-new-script)
+* [tui-press](https://github.com/sri-arjuna/tui/wiki/tui-press)
 * [tui-printf](https://github.com/sri-arjuna/tui/wiki/tui-printf)
-* [tui-progress]()
-* [tui-psm]()
-* [tui-read]()
-* [tui-rnd]()
-* [tui-select]()
+* [tui-progress](https://github.com/sri-arjuna/tui/wiki/tui-progress)
+* [tui-psm](https://github.com/sri-arjuna/tui/wiki/tui-psm)
+* [tui-read](https://github.com/sri-arjuna/tui/wiki/tui-read)
+* [tui-rnd](https://github.com/sri-arjuna/tui/wiki/tui-rnd)
+* [tui-select](https://github.com/sri-arjuna/tui/wiki/tui-select)
 * [tui-status](https://github.com/sri-arjuna/tui/wiki/tui-status)
-* [tui-str-usb]()
-* [tui-tar]()
-* [tui-terminal]()
+* [tui-str-usb](https://github.com/sri-arjuna/tui/wiki/tui-str-usb)
+* [tui-tar](https://github.com/sri-arjuna/tui/wiki/tui-tar)
+* [tui-terminal](https://github.com/sri-arjuna/tui/wiki/tui-terminal)
 * [tui-title](https://github.com/sri-arjuna/tui/wiki/tui-printf)
-* [tui-title]()
-* [tui-wait]()
-* [tui-web]()
-* [tui-yesno]()
+* [tui-wait](https://github.com/sri-arjuna/tui/wiki/tui-wait)
+* [tui-web](https://github.com/sri-arjuna/tui/wiki/tui-web)
+* [tui-yesno](https://github.com/sri-arjuna/tui/wiki/tui-yesno)
 
-## Commands - Methodology
--------------------
+Commands - Methodology
+========================
 
 Out of scale
---
-* tui-browser, 
+-
+* [tui-browser](https://github.com/sri-arjuna/tui/wiki/tui-browser)
+
+Basic Display
+-
+
+These tools are the most used to display information to the user
+* [tui-echo](https://github.com/sri-arjuna/tui/wiki/tui-printf)
+* [tui-header](https://github.com/sri-arjuna/tui/wiki/tui-printf)
+* [tui-printf](https://github.com/sri-arjuna/tui/wiki/tui-printf)
+* [tui-progress](https://github.com/sri-arjuna/tui/wiki/tui-progress)
+* [tui-list](https://github.com/sri-arjuna/tui/wiki/tui-list)
+* [tui-status](https://github.com/sri-arjuna/tui/wiki/tui-status)
+* [tui-title](https://github.com/sri-arjuna/tui/wiki/tui-printf)
+
+User interactions : Script
+-
+
+These tools should simplify coding, and have their output alread wraped to match the rest of the TUI theme.
+* [tui-press](https://github.com/sri-arjuna/tui/wiki/tui-press)
+* [tui-read](https://github.com/sri-arjuna/tui/wiki/tui-read)
+* [tui-select](https://github.com/sri-arjuna/tui/wiki/tui-select)
+* [tui-str-usb](https://github.com/sri-arjuna/tui/wiki/tui-str-usb)
+* [tui-wait](https://github.com/sri-arjuna/tui/wiki/tui-wait)
+* [tui-yesno](https://github.com/sri-arjuna/tui/wiki/tui-yesno)
+
+
+
+User interactions : External commands
+-
+
+* [tui-dd](https://github.com/sri-arjuna/tui/wiki/tui-dd)
+* [tui-download](https://github.com/sri-arjuna/tui/wiki/tui-download)
+* [tui-filemgr](https://github.com/sri-arjuna/tui/wiki/tui-filemgr)
+* [tui-install](https://github.com/sri-arjuna/tui/wiki/tui-install)
+* [tui-tar](https://github.com/sri-arjuna/tui/wiki/tui-tar)
+* [tui-terminal](https://github.com/sri-arjuna/tui/wiki/tui-terminal)
+* [tui-web](https://github.com/sri-arjuna/tui/wiki/tui-web)
+
+
+Advanced
+-
+* [tui-bgjob](https://github.com/sri-arjuna/tui/wiki/tui-bgjob)
