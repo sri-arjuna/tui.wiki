@@ -23,5 +23,5 @@ Examples:
     
     tui-bgjob -f /path/to/file_which_changes_size \
                "/path/to/script with space.sh" \
-	       "Job running..." \
-	       "Job done!"
+               "Job running..." \
+               "Job done!"
