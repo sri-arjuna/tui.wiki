@@ -19,6 +19,10 @@ The simplest use is with the default progress indication, the animated dash.
 	do 	tui-progress "Working with:" 	"$entry"
 	done
 
+Which will look similar to:
+
+	# | Working with:                     entry                     [  |   ] | #
+
 A little bit more preparation is needed, when you want the list processed to have the current and max number displayed.
 
 	declare -a list
@@ -32,6 +36,11 @@ A little bit more preparation is needed, when you want the list processed to hav
 		sleep 0.3
 	done
 
+Which will look similar to:
+
+	# | Working on file:                     file                     7 / 20 | #
+	
+
 Simliar is for the the bar progress indication, but it has one drawback.
 Like the 'max' number indication, it requires a maximum value, and upon each new call, the bar fills up more relativly to its percentage, which is displayed either.
 
@@ -44,4 +53,7 @@ Like the 'max' number indication, it requires a maximum value, and upon each new
 		# TODO
 		./tui-progress -bm $count  "$msg"
 	done
-	
+
+Which will look similar to:
+
+	# | Updating the file its timestamp                             # [ 5% ] | #
