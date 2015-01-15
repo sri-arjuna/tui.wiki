@@ -2,6 +2,7 @@
 
 1. Intro
 2. [Commands, Methodology](https://github.com/sri-arjuna/tui/wiki#commands---methodology)
+
 	2.1. [Out of Scale](https://github.com/sri-arjuna/tui/wiki#out-of-scale)
 	2.2. [Basic Display](https://github.com/sri-arjuna/tui/wiki#basic-display)
 	2.2. [Coding Helpers](https://github.com/sri-arjuna/tui/wiki#coding-helpers)
