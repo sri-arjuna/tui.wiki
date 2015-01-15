@@ -67,3 +67,11 @@ Combined, this could look like:
 This will output as:
 
     # | Starting something                                          [  ∞   ] | #
+
+And do not forget, for reporting purposes, you can also display a centered value like this:
+
+    tui-status 0 "Copied to $PWD:" "filename"
+
+Which will look like:
+
+    # | Copied to /home/user:                filename               [  √   ] | #
