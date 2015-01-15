@@ -30,7 +30,6 @@ But to preserve a select-like menu, how about this:
 	list="a b"
 	while true ; do
  	 	string=$(tui-select quit $list)
- 	 	
 		case "$string" in
 		a)	echo one	;;
 		b)	echo two	;;
