@@ -16,11 +16,11 @@ Examples:
 	
 'As is' this obviously fails:
 
-	# | Failed to create /path/to/logfile as sea                        [  ✘   ] | #
+	# | Failed to create /path/to/logfile as sea                    [  ✘   ] | #
 
 However, when passing a path one has write access to, this will be displayed:
 
-	# | Server: Started                                                          | #
+	# | Server: Started                                                      | #
 
 and the according log message will look like:
 
