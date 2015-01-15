@@ -41,6 +41,8 @@ tui-status requires a number/exit status as first argument, that number is trans
 
 ## Provides - Commands
 * tui
+* [tui-bgjob](https://github.com/sri-arjuna/tui/wiki/tui-bgjob)
+* [tui-bol-sudo](https://github.com/sri-arjuna/tui/wiki/tui-bol-sudo)
 * [tui-echo](https://github.com/sri-arjuna/tui/wiki/tui-printf)
 * [tui-edit](https://github.com/sri-arjuna/tui/wiki/tui-edit)
 * tui-download
