@@ -21,6 +21,6 @@ tui-edit [/path/to/]FILENAME FILE2 ...
 
 Configuration:
 --------------
-/etc/tui/apps.conf
+*) /etc/tui/apps.conf
 
-$HOME/.config/tui/apps.conf
+*) $HOME/.config/tui/apps.conf
