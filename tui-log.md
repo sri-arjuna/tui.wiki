@@ -14,7 +14,7 @@ Examples:
 
 	tui-log -tv /path/to/logfile "Server: Started"
 	
-'As is' this obviously fails:
+'As is' this obviously fails, when run as normal user:
 
 	# | Failed to create /path/to/logfile as sea                    [  ✘   ] | #
 
