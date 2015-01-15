@@ -40,8 +40,9 @@ tui-yesno will simply print the question, and expecting (& accepting) ysjo as ye
 tui-status requires a number/exit status as first argument, that number is translated into a visual string and reported init-style'ish.
 
 But see more on the according wiki page:
-1. [Commands, Methodology](Commands - Methodology)
-2. [Commands, Alphabetic](Commands - Alphabetic order)
+
+1. [Commands, Methodology](https://github.com/sri-arjuna/tui/wiki#commands---methodology)
+2. [Commands, Alphabetic](https://github.com/sri-arjuna/tui/wiki#commands---alphabetic-order)
 
 
 Commands - Methodology
