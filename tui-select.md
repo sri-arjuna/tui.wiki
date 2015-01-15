@@ -27,7 +27,8 @@ But to preserve a select-like menu, how about this:
 
 	string=""
 	while [[ ! "$string" = "quit" ]]
-	do	string=$(tui-select quit $list)
+	do
+ 	 	string=$(tui-select quit $list)
  	 	
 		case "$string" in
 		condition)	echo one	;;
