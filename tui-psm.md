@@ -1,9 +1,7 @@
 Description:
 ------------
 
-This command for advanced scripting is thought to give you assistance when or if you need to, 
-
-Either: 
+This command for advanced scripting is thought to give you assistance when or if you need to, either: 
 
 * run many, many, lots of many scripts 
 * run several scripts to exit successfull, to run another only then
