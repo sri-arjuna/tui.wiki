@@ -21,6 +21,7 @@ you might like the simplicity of this:
 
 Lets say script <name>-6.sh requires the scripts 1-5 to be executed successfully.
 Using the **-q** triggers tui-psm to be quiet, so there will be no output at all.
+Using the **-c** triggers the exit status to return the number of successfully exited scripts.
 
 	tui-psm -qc *-[1-5].sh
 	[[ $? -eq 5 ]] && sh *-6.sh
