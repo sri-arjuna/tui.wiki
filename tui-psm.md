@@ -19,10 +19,10 @@ Syntax is simple:
 If you need to make sure a script is only executed if any given number of required scripts are run previously,
 you might like the simplicity of this:
 
-Lets say script <name>-6.sh requires the scripts 1-5 to be executed successfully
+Lets say script <name>-6.sh requires the scripts 1-5 to be executed successfully.
 Using the **-q** triggers tui-psm to be quiet, so there will be no output at all.
 
-	tui-psm -qc *-[1-5].sh 2>/dev/zero
+	tui-psm -qc *-[1-5].sh
 	[[ $? -eq 5 ]] && sh *-6.sh
 	
 
