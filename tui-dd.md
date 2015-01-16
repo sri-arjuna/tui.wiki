@@ -20,3 +20,9 @@ Recomended usage:
 Of course, if already loged as root, and not knowing which device your USB is, this is already enough:
 
 	tui-dd file.img
+	
+	# | Use USB as target? (y/n)                                           y | #
+	# | 1) usb-Multiple_Card_Reader_058F63666485-0:0                         | #
+	# |                           2) usb-SWISSBIT_Twist_99999999F900011d-0:0 | #
+	# | > 2
+	# | Writing AwesomeWM_3.17.8... to /dev/sdc...      (38MB)      [  /   ] | #
