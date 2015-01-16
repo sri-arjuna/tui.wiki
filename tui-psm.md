@@ -29,13 +29,13 @@ Using the **-c** triggers the exit status to return the number of successfully e
 
 	
 
-More use is to change to the directory containing the scripts all call:
+More use is to change to the directory containing the scripts and call:
 
 	tui-psm *
 	
 Which then could look like this:
 
-	# | Paralell Script Manager (0.7.2)                  2015-01-16 22:30:50 | #
+	# | Paralell Script Manager (0.8)                    2015-01-16 22:30:50 | #
 	# |                               Status                                 | #
 	# | Running script                     25660                    [  ∞   ] | #
 	# | Finished script-0.sh                                        [  √   ] | #
