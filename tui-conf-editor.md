@@ -38,8 +38,8 @@ Could look like this:
 	# |                                                                      | #
 	# | Please select wich value to change:                                  | #
 	# | 1) Back                    2) Edit                   3) GRUB_TIMEOUT | #
-	# | 4)  GRUB_DISTRIBUTOR     5) GRUB_DEFAULT     6) GRUB_DISABLE_SUBMENU | #
-	# | 7)  GRUB_TERMINAL_OUTPUT           8) GRUB_CMDLINE_LINUX             | #
+	# | 4) GRUB_DISTRIBUTOR     5) GRUB_DEFAULT     6) GRUB_DISABLE_SUBMENU  | #
+	# | 7) GRUB_TERMINAL_OUTPUT                        8) GRUB_CMDLINE_LINUX | #
 	# |                                             9) GRUB_DISABLE_RECOVERY | #
-	# | 10)  GRUB_GFXMODE                                     11) GRUB_THEME | #
+	# | 10) GRUB_GFXMODE                                      11) GRUB_THEME | #
 	# | > 
