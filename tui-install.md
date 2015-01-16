@@ -22,6 +22,10 @@ Could look like:
 
 There is also a verbose mode:
 
+	sudo tui-install -v vim nano vi
+	
+Will look like:
+
 	# | Installed package: vim                                      [  √   ] | #
 	# | Installed package: nano                                     [  √   ] | #
 	# | Installed package: vi                                       [  √   ] | #
