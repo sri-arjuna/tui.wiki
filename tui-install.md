@@ -36,6 +36,7 @@ Get the current Distro:
 	tui-install -d
 
 Prints out:
+
 	Fedora
 	
 Get which linux this distro is based on:
