@@ -27,4 +27,17 @@ Could output like:
 	
 You can also get a list of available variables within a file:
 
-	list=value=$(tui-conf-get -l /etc/default/grub )
+	list=$(tui-conf-get -l /etc/default/grub )
+	echo "$list"
+
+Could output like:
+
+	GRUB_TIMEOUT
+	GRUB_DISTRIBUTOR
+	GRUB_DEFAULT
+	GRUB_DISABLE_SUBMENU
+	GRUB_TERMINAL_OUTPUT
+	GRUB_CMDLINE_LINUX
+	GRUB_DISABLE_RECOVERY
+	GRUB_GFXMODE
+	GRUB_THEME
