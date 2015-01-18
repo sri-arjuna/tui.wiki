@@ -31,8 +31,9 @@ To use thee current directory you are in as 'Virtual Root' ($BASE internal) simp
 	
 Now lets make a 'personal' example, this could be either an alias or a script:
 
-	tui-browser 	-T "Post Installation Scripts" \
-			-p "$HOME/bin/post.bin/"
-			-s "$HOME/bin/post.functions/"
-			-c "$HOME/bin/post.conf"
+	tui-browser 	\
+		-T "Post Installation Scripts" \
+		-p "$HOME/bin/post.bin/" \
+		-s "$HOME/bin/post.functions/" \
+		-c "$HOME/bin/post.conf"
 			
