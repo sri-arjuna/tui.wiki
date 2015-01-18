@@ -19,6 +19,7 @@ Another powerfull function of tui-browser is if you ever want to:
 * have several scripts as a 'function library' to other scripts,
 * and using a configuration file, 
 * and have multiple files (all scripts 'inside' any subfolder of the BASE ) to have access to these functions,
+
 without the need to source these files in each and every script called.
 
 So with both the **-c /path/to/configfile** and the **-s /path/to/dir_to_source** one has the option to make functions and variables from those passed arguments available to all scripts which will be called by tui-browser.
