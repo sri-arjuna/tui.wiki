@@ -24,7 +24,8 @@ without the need to source these files in each and every script called.
 
 So with both the **-c /path/to/configfile** and the **-s /path/to/dir_to_source** one has the option to make functions and variables from those passed arguments available to all scripts which will be called by tui-browser.
 
-So if you have like 4 scripts using all the same function, you can export this to a single file, and invoke it by **-s /path/to/file_with_function**.
+So if you have like 4 scripts using all the same function, you can export this to a single file, and make it available by adding **-s /path/to/file_with_function** to the command.
+
 
 Examples:
 ---------
@@ -39,4 +40,5 @@ Now lets make a 'personal' example, this could be either an alias or a script:
 			-T "Post Installation Scripts" \
 			-p "$HOME/bin/post.bin/" \
 			-s "$HOME/bin/post.functions/" \
-			-c "$HOME/bin/post.conf"
+			-c "$HOME/bin/post-1.conf" \
+			-c "$HOME/bin/post-2.conf"
