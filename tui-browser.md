@@ -14,8 +14,11 @@ None of these **default.{cmd,info,help}** will be shown in the menu, neither in 
 
 However, by passing **-d STRING** you can change it from **default.{cmd,info,help}** to **STRING.{cmd,info,help}**
 
-Another powerfull function of tui-browser is if you ever want to have several scripst as a 'function library' to other scripts,
-and using a configuration file, and have multiple files (all scripts 'inside' any subfolder of the BASE ) to have access to these functions,
+Another powerfull function of tui-browser is if you ever want to:
+
+* have several scripts as a 'function library' to other scripts,
+* and using a configuration file, 
+* and have multiple files (all scripts 'inside' any subfolder of the BASE ) to have access to these functions,
 without the need to source these files in each and every script called.
 
 So with both the **-c /path/to/configfile** and the **-s /path/to/dir_to_source** one has the option to make functions and variables from those passed arguments available to all scripts which will be called by tui-browser.
@@ -32,8 +35,7 @@ To use thee current directory you are in as 'Virtual Root' ($BASE internal) simp
 Now lets make a 'personal' example, this could be either an alias or a script:
 
 	tui-browser 	\
-		-T "Post Installation Scripts" \
-		-p "$HOME/bin/post.bin/" \
-		-s "$HOME/bin/post.functions/" \
-		-c "$HOME/bin/post.conf"
-			
+			-T "Post Installation Scripts" \
+			-p "$HOME/bin/post.bin/" \
+			-s "$HOME/bin/post.functions/" \
+			-c "$HOME/bin/post.conf"
