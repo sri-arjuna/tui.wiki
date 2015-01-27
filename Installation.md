@@ -1,4 +1,4 @@
-Installing TUI to your system is an easy task of 2 steps:
+Installing TUI to your system is an easy task:
 
 Fedora (_any_ RH based linux) users can use the repositry:
 
