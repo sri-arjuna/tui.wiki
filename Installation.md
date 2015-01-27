@@ -6,7 +6,7 @@ Fedora users can use the repositry:
                  https://sea.fedorapeople.org/sea-devel.repo
     sudo yum install tui
 
-All other can use git:
+All other can use **git**:
 
     sudo git clone https://github.com/sri-arjuna/tui.git /tmp/tui.inst
     cd /tmp/tui.inst
