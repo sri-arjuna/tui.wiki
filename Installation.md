@@ -9,5 +9,12 @@ Fedora users can use the repositry:
 All other can use git:
 
     sudo git clone https://github.com/sri-arjuna/tui.git /tmp/tui.inst
-    sudo sh /tmp/tui.inst/install.sh
+    cd /tmp/tui.inst
+    sudo sh ./install.sh
 
+Of course, **wget** could work too:
+
+    wget "https://github.com/sri-arjuna/tui/archive/master.zip"
+    unzip master.zip
+    cd tui-master
+    sudo sh ./install.sh
