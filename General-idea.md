@@ -23,10 +23,6 @@ As in:
 	{
 		emacs "$1"
 	}
-	function my_status()
-	{
-		
-	}
 	my_title "Example script"
 	my_echo "Opening now a file.."
 	edit_file "/path/to/file"
