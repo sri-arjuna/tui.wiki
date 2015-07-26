@@ -1,20 +1,9 @@
 Installing TUI to your system is an easy task:
 
-Fedora (_any_ RH based linux) users can use the repositry:
+Either download and extract the zipfile or download the source using git.
 
-    sudo wget -O /etc/yum.repos.d/sea-devel.repo \
-                 https://sea.fedorapeople.org/sea-devel.repo
-    sudo yum install tui
+Either way after that, change to the created directory and for best results (arch,fedora), i recommend to run this:
 
-All other can use **git**:
-
-    sudo git clone https://github.com/sri-arjuna/tui.git /tmp/tui.inst
-    cd /tmp/tui.inst
-    sudo sh ./install.sh
-
-Of course, **wget** could work too:
-
-    wget "https://github.com/sri-arjuna/tui/archive/master.zip"
-    unzip master.zip
-    cd tui-master
-    sudo sh ./install.sh
+    ./configure --prefix=/ --datarootdir=/usr/share
+    make
+    su -c "make install"
