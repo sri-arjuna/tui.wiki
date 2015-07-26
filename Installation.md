@@ -1,6 +1,6 @@
 Installing TUI to your system is an easy task:
 
-It is highly recommended to place the application directory inside: ##/usr/src##
+It is highly recommended to place the application directory inside: **/usr/src**
 
 Either download and extract the zipfile or download the source using git.
 
@@ -16,7 +16,7 @@ At any later time, if you want to uninstall TUI:
     cd /usr/src/tui
     make uninstall
 
-Optionaly you could remove the source as well, by doing these steps afterwards:
+Optionally you could remove the source as well, by doing these steps afterwards:
 
     cd ..
     rm -fr tui
